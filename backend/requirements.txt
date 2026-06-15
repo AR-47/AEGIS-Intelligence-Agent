@@ -1,0 +1,38 @@
+# ============================================
+# AEGIS LAUNCH INTELLIGENCE
+# Backend Dependencies
+# ============================================
+
+# --- Core Framework ---
+fastapi==0.115.12
+uvicorn[standard]==0.34.3
+pydantic==2.11.3
+pydantic-settings==2.9.1
+
+# --- Database ---
+sqlalchemy[asyncio]==2.0.41
+asyncpg==0.30.0
+alembic==1.15.2
+redis[hiredis]==6.2.0
+
+# --- Scheduler ---
+apscheduler==3.11.0
+
+# --- HTTP Client ---
+httpx==0.28.1
+aiohttp==3.12.6
+
+# --- Logging ---
+loguru==0.7.3
+
+# --- Utilities ---
+python-dotenv==1.1.0
+orjson==3.10.18
+
+# --- AI & Embeddings (Stage 10+) ---
+# sentence-transformers==3.4.1
+# faiss-cpu==1.11.0
+
+# --- Development ---
+# pytest==8.4.1
+# pytest-asyncio==1.0.0

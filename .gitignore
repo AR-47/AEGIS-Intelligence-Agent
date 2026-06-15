@@ -1,0 +1,46 @@
+# ============================================
+# AEGIS LAUNCH INTELLIGENCE
+# ============================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# --- Virtual Environment ---
+venv/
+.venv/
+env/
+
+# --- Environment ---
+.env
+*.env.local
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Data ---
+data/faiss/*.index
+data/logs/*.log
+data/models/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Node (Dashboard) ---
+node_modules/
+dashboard/dist/
+
+# --- Database ---
+*.db
+*.sqlite3

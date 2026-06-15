@@ -1,0 +1,9 @@
+[project]
+name = "aegis-launch-intelligence"
+version = "1.0.0"
+description = "AI-Powered Low-Cap Cryptocurrency Discovery & Intelligence Platform"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
